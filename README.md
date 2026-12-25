@@ -65,8 +65,7 @@ How to Run
 7. Save and run the simulation.
 The repository should contain the actual final design.sv,
 testbench.sv, the waveform screenshot, and the project report.
-Waveform
-Add the saved EPWave screenshot to this repository
+
 
 Limitations and Future Work
 
